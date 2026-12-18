@@ -7,25 +7,64 @@
     <link rel="stylesheet" href="boostapt/bootstrap-5.3.9-dist/bootstrap-5.3.9-dist/css/bootstrap.min.css">
 </head>
 <body>
-  
-    <div class="bg-light">
+  <nav class="navbar navbar-expand-md navbar-light fixed-top">
+    <div class="container">
+        <a  class="navbar-brand text-uppercase fw-bold"  href="/salut.html">
+            <span class="bg-primary bg-gradient p-1 rounded-3 text-lifht">MK</span>
+            designer
+        </a>
+         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+     <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+      <a class="navbar-brand" href="#dieudonne">qui suis-je</a>
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#expertise">Expertise</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#portfolio">portfolio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" href="#contact" tabindex="-1" aria-disabled="true">contact</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+    
         <div class="container">
-            <div class="bg-secondary py-4 ">
-               
-                
-            </div>
-            <section class="my-5">
-                <div class="row">
+        
+        <section id="dieudenne"class="my-5">
+                <div class="row gy-4 align-items-center">
                   <div class="col">
-                    <h1 class="text">je suis  Dieudonne et designer</h1>
-                    <h2>bieuvenue dans mon univers creatif</h2>
-                    <button>mon experience</button>
+                    <h1 class="fw-bold ">je suis  Dieudonne  kalumba  designer web</h1>
+                    <h2 class="fw-light ">bieuvenue dans mon univers creatif</h2>
+                    <button class="mt-5">mon experience</button>
                 </div>
+                
                 <div class="col">
-                    <img src="boostapt/image_search_1794571915180.png" alt="mon logo" class="w-100">
+                    <figure> 
+                        
+                        <img src="boostapt/IMG-20261217-WA0057.jpg" alt="mon logo" class="w-100 img-thumbnail">
+                        <figcaption class="figure-caption text-center"> DIEUDONNE KALUMBA ETUDIANT A L'UNIKIN</figcaption>
+
+                    </figure>
+                   
                 </div>
 
             </div> 
+            <div class="row">
+                <h1 id="expertise" class="fw-bold">Mon experitise</h1>
+                <h2 class="fw-light">Dévéloppement web ,reseau et design</h2>
+            </div>
+            <div  id="portfolio"  class="row bg-secondary-subtle">
+                <h1  class=" fw-bold">mon portfolio</h1>
+                <h2 class="fw-light">projet perso et pro</h2>
+            </div>
+            <div id="contact"      class="row">
+                <h1 class="fw-bold"> un projet de creation web ? </h1>
+                <h2 class="fw-light">Allons en discuter autour d'un cadé</h2>
+            </div>
             </section>
            
            
@@ -33,7 +72,7 @@
         </div>
 
 
-    </div>
+
     <script src="boostapt/bootstrap-5.3.9-dist/bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
